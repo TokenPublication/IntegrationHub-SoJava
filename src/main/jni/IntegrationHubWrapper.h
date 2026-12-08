@@ -78,6 +78,14 @@ extern "C" int sendBasket(ConnectionWrapper* ptr, std::string jsonData);
 extern "C" int sendPayment(ConnectionWrapper* ptr, std::string jsonData);
 
 /**
+ * @brief Sends custom action to the fiscal device.
+ * @param ptr A pointer to the ConnectionWrapper object.
+ * @param jsonData A JSON string representing the action data.
+ * @return An integer status code indicating the result of the operation.
+ */
+extern "C" int sendAction(ConnectionWrapper* ptr, std::string jsonData);
+
+/**
  * @brief Retrieves fiscal information from the POS device
  * @param ptr Pointer to the ConnectionWrapper object
  * @return JSON string containing the fiscal information
